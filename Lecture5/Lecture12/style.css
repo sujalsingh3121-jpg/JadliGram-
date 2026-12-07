@@ -1,0 +1,90 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+h1 {
+    border: 10px solid pink;
+ 
+
+}
+span{
+    display: inline-block;
+    border:1px solid blue;
+    width:40px;
+    height:20px;
+    position:relative;
+    left:7px;
+    right:5px;
+    top:10px;
+    bottom:600px;
+    
+} 
+
+.box{
+    display: inline-block;
+    border:1px solid red;
+    width: 100px;
+    height: 40px;
+    margin-top: 20px;
+    background-color:yellow;
+    text-align:centre;
+
+
+}
+#box3{
+    position: fixed ;
+    top:0px;
+    left:500px;
+    right:0px;
+}
+/* 
+#wrapper{
+
+    padding:0px;
+    border:10px solid red;
+    width:1vw;
+    height:1vh;
+    position:relative;
+} */
+
+p{
+    display:inline-block;
+    background-color: red;
+    text-align: center;
+    color: white;
+    width:90px;
+    height:80px;
+    font-size: 60px;
+    padding: 30px;
+    border-radius: 50%;
+    position:absolute;
+    top:60px;
+    left:200px;
+    z-index:-1;
+
+}
+
+img {
+    position: relative;
+    top: 10px;
+    left:-50px;
+
+}
+
+.box4{
+
+}
+
+
+
+
+
+
+
+
+
+h2{
+    /* display:none; */
+    /* visibility:hidden; */
+}

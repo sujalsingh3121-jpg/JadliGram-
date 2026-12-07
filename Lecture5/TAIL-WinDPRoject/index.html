@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind CSS Project</title>
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body>
+    <header class="border-b border-(--border-subtle) bg-(--navbar-bg)">
+        <nav aria-label="Main navigation" class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-6 py-3">
+           <a href="#top">Sujal<span class="text-amber-400">.</span>dev</a>
+
+           <ul class="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-(--text-3)">
+                <li><a class="transition-colors hover:text-(--text-1)" href="#stack">Stack</a></li>
+                <li><a class="transition-colors hover:text-(--text-1)" href="#projects">Projects</a></li>
+                <li><a class="transition-colors hover:text-(--text-1)" href="#experience">Experience</a></li>
+                <li><a class="transition-colors hover:text-(--text-1)" href="#contact">Contact</a></li>
+           </ul>
+
+           <a href="#blog" class="flex items-center gap-3 rounded-full border border-(--accent-border) px-4 py-1.5 text-(--accent) transition-colors hover:bg-(--accent-dim)">
+            Read Blog
+            <svg aria-hidden="true" class="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path d="M7 17 17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+            </svg>
+           </a>
+           </nav>
+    </header> 
+
+
+    <main id="top">
+        <section class="flex min-h-[calc(100vh-5rem)] items-center justify-center px-6">
+            <div class="mx-auto flex w-full max-w-6xl flex-col items-start gap-6 px-6">
+                <div class="flex items-center gap-2 rounded-full border border-(--border) px-3 py-1.5 text-sm text-(--text-2)">
+                    <span aria-hidden="true" class="inline-block h-2.5 w-2.5 animate-pulse rounded-full bg-emerald-300 shadow-[0_0_12px_rgba(74,222,128,0.8)]"></span>
+                    <p>Open to new opportunities</p>
+                </div>
+
+
+                <h1 class="animate-fade-in-up font-serif text-4xl font-bold text-amber-400 sm:text-5xl">
+                    <span class="block">Sujal</span>
+                    <span class="block text-(--text-4)">Singh</span>
+                </h1>
+                <p class="mb-10 max-w-xl text-lg text-(--text-2) md:text-xl">
+                    I am a full-stack developer who loves building things. I built this portfolio to showcase what I have learned.
+                </p>
+
+                <div class="flex flex-wrap items-center gap-4 sm:gap-6">
+                    <a href="#projects" class="rounded-full bg-amber-400 px-6 py-3 text-sm font-medium text-black transition-colors hover:bg-amber-300">
+                        View Projects
+                    </a>
+                    <a href="#contact" class="inline-flex items-center gap-2 rounded-full border border-amber-500 px-6 py-3 text-sm font-medium text-(--text-1) transition-colors hover:bg-(--accent-dim)">
+                        Get in touch
+                        <svg aria-hidden="true" class="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path d="M7 17 17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                        </svg>
+                    
+                    </a>
+                </div>
+            </div>
+
+        </section>
+        <div class="mx-auto max-w-6xl px-6 pb-12">
+            <p class="text-sm text-(--text-3)">
+                <span class="font-semibold text-(--text-1)">50+</span> projects
+            </p>
+        </div>
+
+
+
+        <section id="stack" class="border-t border-(--border) py-20">
+            <div class="mx-auto max-w-6xl px-6">
+                <h2 class="text-xs uppercase tracking-widest text-(--text-3)">Tech Stack</h2>
+                <ul class="mt-4 flex flex-wrap gap-2">
+                    <li class="cursor-default rounded-full border border-(--border) px-3 py-1 text-xs text-(--text-4) transition-all duration-200 hover:-translate-y-0.5 hover:border-amber-400 hover:bg-(--accent-dim) hover:text-amber-400 focus-visible:border-amber-400 focus-visible:bg-(--accent-dim) focus-visible:text-amber-400">Frontend</li>
+                    <li class="cursor-default rounded-full border border-(--border) px-3 py-1 text-xs text-(--text-4) transition-all duration-200 hover:-translate-y-0.5 hover:border-amber-400 hover:bg-(--accent-dim) hover:text-amber-400 focus-visible:border-amber-400 focus-visible:bg-(--accent-dim) focus-visible:text-amber-400">React</li>
+                    <li class="cursor-default rounded-full border border-(--border) px-3 py-1 text-xs text-(--text-4) transition-all duration-200 hover:-translate-y-0.5 hover:border-amber-400 hover:bg-(--accent-dim) hover:text-amber-400 focus-visible:border-amber-400 focus-visible:bg-(--accent-dim) focus-visible:text-amber-400">Backend</li>
+                    <li class="cursor-default rounded-full border border-(--border) px-3 py-1 text-xs text-(--text-4) transition-all duration-200 hover:-translate-y-0.5 hover:border-amber-400 hover:bg-(--accent-dim) hover:text-amber-400 focus-visible:border-amber-400 focus-visible:bg-(--accent-dim) focus-visible:text-amber-400">DevOps</li>
+                    <li class="cursor-default rounded-full border border-(--border) px-3 py-1 text-xs text-(--text-4) transition-all duration-200 hover:-translate-y-0.5 hover:border-amber-400 hover:bg-(--accent-dim) hover:text-amber-400 focus-visible:border-amber-400 focus-visible:bg-(--accent-dim) focus-visible:text-amber-400">AWS</li>
+                    <li class="cursor-default rounded-full border border-(--border) px-3 py-1 text-xs text-(--text-4) transition-all duration-200 hover:-translate-y-0.5 hover:border-amber-400 hover:bg-(--accent-dim) hover:text-amber-400 focus-visible:border-amber-400 focus-visible:bg-(--accent-dim) focus-visible:text-amber-400">Express</li>
+                    <li class="cursor-default rounded-full border border-(--border) px-3 py-1 text-xs text-(--text-4) transition-all duration-200 hover:-translate-y-0.5 hover:border-amber-400 hover:bg-(--accent-dim) hover:text-amber-400 focus-visible:border-amber-400 focus-visible:bg-(--accent-dim) focus-visible:text-amber-400">Node.js</li>
+                    <li class="cursor-default rounded-full border border-(--border) px-3 py-1 text-xs text-(--text-4) transition-all duration-200 hover:-translate-y-0.5 hover:border-amber-400 hover:bg-(--accent-dim) hover:text-amber-400 focus-visible:border-amber-400 focus-visible:bg-(--accent-dim) focus-visible:text-amber-400">TypeScript</li>
+                    <li class="cursor-default rounded-full border border-(--border) px-3 py-1 text-xs text-(--text-4) transition-all duration-200 hover:-translate-y-0.5 hover:border-amber-400 hover:bg-(--accent-dim) hover:text-amber-400 focus-visible:border-amber-400 focus-visible:bg-(--accent-dim) focus-visible:text-amber-400">GitHub</li>
+
+                </ul>
+            </div>
+
+        </section>
+
+
+
+        <section id="projects" class="border-t border-(--border) py-20">
+            <div class="mx-auto max-w-6xl px-6">
+                <h2 class="mb-4 text-xs uppercase tracking-widest text-(--text-3)">
+                    Selected Work
+                </h2>
+                <div class="flex flex-wrap items-center justify-between gap-4">
+                    <h3 class="font-serif text-2xl font-extralight">Projects I've deployed</h3>
+                    <a href="#projects" class="inline-flex items-center gap-2 text-sm text-(--text-4) transition-colors hover:text-(--text-1)">
+                        All Projects
+                        <svg aria-hidden="true" class="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path d="M7 17 17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+
+
+                         
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="mt-8 grid gap-6 md:grid-cols-2">
+                    <article class="group overflow-hidden rounded-xl border border-(--border) bg-(--surface-card)">
+                        <div class="relative flex aspect-video items-center justify-center bg-linear-to-br from-green-200 to-blue-400">
+                            <p class="font-mono text-3xl">("db")</p>
+                            <a
+                                href="#"
+                                aria-label="View FlowDB Studio project"
+                                class="absolute inset-0 flex items-center justify-center gap-2 bg-black/40 text-sm font-medium text-white opacity-0 backdrop-blur-sm transition-opacity duration-200 group-hover:opacity-100 group-focus-within:opacity-100 focus-visible:opacity-100"
+                            >
+                                View Project
+                                <svg aria-hidden="true" class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path d="M7 17 17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="space-y-3 p-5">
+                            <div class="flex items-center justify-between gap-4">
+                                <h3 class="font-serif text-xl font-semibold">FlowDB Studio</h3>
+                                <span class="text-xs uppercase tracking-widest text-(--text-4)">SaaS</span>
+                            </div>
+                            <p class="text-sm leading-relaxed text-(--text-2)">
+                                A visual database management tool with real-time collaboration.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="group overflow-hidden rounded-xl border border-(--border) bg-(--surface-card)">
+                        <div class="relative flex aspect-video items-center justify-center bg-linear-to-br from-violet-200 to-fuchsia-400">
+                            <p aria-hidden="true" class="font-mono text-3xl text-slate-900">SaaS</p>
+                            <a
+                                href="#"
+                                aria-label="View SaaS Platform project"
+                                class="absolute inset-0 flex items-center justify-center gap-2 bg-black/40 text-sm font-medium text-white opacity-0 backdrop-blur-sm transition-opacity duration-200 group-hover:opacity-100 group-focus-within:opacity-100 focus-visible:opacity-100"
+                            >
+                                View Project
+                                <svg aria-hidden="true" class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path d="M7 17 17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="space-y-3 p-5">
+                            <div class="flex items-center justify-between gap-4">
+                                <h3 class="font-serif text-xl font-semibold">SaaS Platform</h3>
+                                <span class="text-xs uppercase tracking-widest text-(--text-4)">SaaS</span>
+                            </div>
+                            <p class="text-sm leading-relaxed text-(--text-2)">
+                                A software-as-a-service system built around people-centric workflows.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="group overflow-hidden rounded-xl border border-(--border) bg-(--surface-card)">
+                        <div class="relative flex aspect-video items-center justify-center bg-linear-to-br from-slate-700 to-slate-950">
+                            <p aria-hidden="true" class="font-mono text-3xl text-white">GitHub</p>
+                            <a
+                                href="#"
+                                aria-label="View GitHub Deployment project"
+                                class="absolute inset-0 flex items-center justify-center gap-2 bg-black/40 text-sm font-medium text-white opacity-0 backdrop-blur-sm transition-opacity duration-200 group-hover:opacity-100 group-focus-within:opacity-100 focus-visible:opacity-100"
+                            >
+                                View Project
+                                <svg aria-hidden="true" class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path d="M7 17 17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="space-y-3 p-5">
+                            <div class="flex items-center justify-between gap-4">
+                                <h3 class="font-serif text-xl font-semibold">GitHub Deployment</h3>
+                                <span class="text-xs uppercase tracking-widest text-(--text-4)">DevOps</span>
+                            </div>
+                            <p class="text-sm leading-relaxed text-(--text-2)">
+                                A project deployed with GitHub and shared with users.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="group overflow-hidden rounded-xl border border-(--border) bg-(--surface-card)">
+                        <div class="relative flex aspect-video items-center justify-center bg-linear-to-br from-emerald-200 to-lime-400">
+                            <p aria-hidden="true" class="font-mono text-3xl text-slate-900">MongoDB</p>
+                            <a
+                                href="#"
+                                aria-label="View MongoDB Project"
+                                class="absolute inset-0 flex items-center justify-center gap-2 bg-black/40 text-sm font-medium text-white opacity-0 backdrop-blur-sm transition-opacity duration-200 group-hover:opacity-100 group-focus-within:opacity-100 focus-visible:opacity-100"
+                            >
+                                View Project
+                                <svg aria-hidden="true" class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path d="M7 17 17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="space-y-3 p-5">
+                            <div class="flex items-center justify-between gap-4">
+                                <h3 class="font-serif text-xl font-semibold">MongoDB Project</h3>
+                                <span class="text-xs uppercase tracking-widest text-(--text-4)">Database</span>
+                            </div>
+                            <p class="text-sm leading-relaxed text-(--text-2)">
+                                An exploratory project built with MongoDB.
+                            </p>
+                            <p class="mb-3 text-sm text-(--text-3) max-w-xl" >Led the redesign of the stripe dashboard's reporting surface, improving prefomance by 40% 
+                                and collaborating with a cross-functional team of 8 enngineers and 3 designers across 3 timezones.
+
+                            </p>
+                        </div>
+                          <div>
+                            
+                          </div>
+
+
+
+
+                    </article>
+                </div>
+            </div>             
+        </section>
+
+        <section id="experience" class="border-t border-(--border) py-20">
+            <div class="mx-auto max-w-6xl px-6">
+                <h2 class="mb-8 text-xs uppercase tracking-widest text-(--text-3)">Experience</h2>
+                <ol class="grid gap-6 md:grid-cols-2">
+                    <li class="rounded-xl border border-(--border) bg-(--surface-card) p-6">
+                        <div class="mb-3 flex items-center justify-between gap-4">
+                            <span class="text-xs font-semibold uppercase tracking-widest text-amber-400">01</span>
+                            <span class="text-xs uppercase tracking-widest text-(--text-4)">Experience</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-(--text-1)">Senior Development Engineer</h3>
+                    </li>
+                    <li class="rounded-xl border border-(--border) bg-(--surface-card) p-6">
+                        <div class="mb-3 flex items-center justify-between gap-4">
+                            <span class="text-xs font-semibold uppercase tracking-widest text-amber-400">02</span>
+                            <span class="text-xs uppercase tracking-widest text-(--text-4)">Experience</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-(--text-1)">Junior Frontend Engineer</h3>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="contact" class="border-t border-(--border) py-20">
+            <div class="mx-auto max-w-6xl px-6">
+                <div class="rounded-xl border border-(--border) bg-(--surface-card) px-6 py-10 text-center md:px-12">
+                    <h2 class="text-xs uppercase tracking-widest text-(--text-3)">Get in touch</h2>
+                    <p class="mx-auto mt-4 max-w-xl font-serif text-2xl text-(--text-1)">
+                        Have a project in mind or want to work together?
+                    </p>
+                    <a
+                        href="mailto:nsujalsingh@example.com"
+                        class="mt-6 inline-flex items-center gap-2 rounded-full bg-amber-400 px-6 py-3 text-sm font-medium text-black transition-colors hover:bg-amber-300"
+                        aria-label="Email nsujalsingh@example.com"
+                    >
+                        nsujalsingh@example.com
+                        <svg aria-hidden="true" class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path d="M7 17 17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+
+    <footer class="border-t border-(--border)">
+        <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 py-6 sm:flex-row">
+            <p class="text-sm text-(--text-3)">© 2026 Sujal Singh</p>
+            <nav aria-label="Social links" class="flex items-center gap-3">
+                <a
+                    href="https://www.linkedin.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn"
+                    class="rounded-full border border-(--border) px-4 py-2 text-sm text-(--text-3) transition-all duration-200 hover:-translate-y-0.5 hover:border-amber-400 hover:bg-(--accent-dim) hover:text-amber-400"
+                >
+                    LinkedIn
+                </a>
+                <a
+                    href="https://github.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub"
+                    class="rounded-full border border-(--border) px-4 py-2 text-sm text-(--text-3) transition-all duration-200 hover:-translate-y-0.5 hover:border-amber-400 hover:bg-(--accent-dim) hover:text-amber-400"
+                >
+                    GitHub
+                </a>
+                <a
+                    href="https://www.instagram.com/" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    aria-label="Instagram"
+                    class="rounded-full border border-(--border) px-4 py-2 text-sm text-(--text-3) transition-all duration-200 hover:-translate-y-0.5 hover:border-amber-400 hover:bg-(--accent-dim) hover:text-amber-400"
+                >
+                    Instagram
+                </a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

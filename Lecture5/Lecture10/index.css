@@ -1,0 +1,41 @@
+h1 {
+    color: black;
+    background-color: pink;
+}
+#h1 {
+    font-family: 'Courier New', Courier, monospace;
+}
+#Lakshya {
+    font-size: 50px;
+}
+p {
+    font-size: 24px;
+    font-weight: 900;
+    font-variant-numeric: ordinal;
+}
+#pinki {
+    font-style: italic;
+    word-break: keep-all;
+}
+#lalit {
+    text-decoration: underline wavy;
+    text-align: center ;
+    text-transform: capitalize;
+    text-shadow: 2px 2px 4px blue;
+}
+#Nilesh{
+    text-align: center;
+    display: block;
+    border: 1px solid red;
+    text-shadow: 2px 2px 4px black;
+}
+
+h5 {  
+    color:rgb(173, 129, 48);
+    color: #b7a52e;
+    color:rgb(64,0,13);
+}
+
+
+
+

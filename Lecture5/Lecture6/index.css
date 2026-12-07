@@ -1,0 +1,75 @@
+/* span{
+ color: purple;   
+}
+
+h3{
+    color: blue;
+}
+
+a{
+    color:violet;
+
+}
+
+ul, li{
+    color:blue;
+}
+
+.class{
+    color:blanchedalmond;
+
+}
+
+.hello{
+    color:chartreuse;
+}
+
+.unique{
+    color:chocolate;
+} */
+
+/* #unique{
+    color:brown;
+    background-color:plum;
+} */
+/* Universal selector */
+/* *{
+    color:aquamarine;
+} */
+
+*div > p{
+    color: blue;
+}
+
+a+p{
+    color:blue;
+}
+
+a ~ p{
+    color:brown;
+}
+
+h1:hover{
+  color:red;
+}
+
+#h4:hover{
+    color:blue
+}
+
+li:last-child{
+color:red;
+}
+
+li:nt-child(2n+3){
+    color:blue;
+}
+
+h1::before{
+    content:"hii";
+}
+
+h1::selection{
+  color: brown;
+  background-color:gray;
+}

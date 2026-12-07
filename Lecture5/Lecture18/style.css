@@ -1,0 +1,160 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    overflow:hidden;
+}
+
+.box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    height: 120px;
+    background-color: aquamarine;
+    font-size: 2rem;
+    text-align: center;
+    transition: width 1s linear, background-color 1s linear;
+    animation-fill-mode: forwards;
+
+}
+
+.box:hover {
+    width: min(500px, calc(100vw - 32px));
+    background-color: purple;
+    transition-duration: 2s;
+}
+
+
+.linear {
+    background-color: rgb(174, 127, 255);
+    transition-timing-function: linear;
+}
+
+.ease {
+    background-color: rgb(90, 86, 99);
+    transition-timing-function: ease;
+}
+
+.ease-in {
+    background-color: rgb(255, 195, 127);
+    transition-timing-function: ease-in;
+}
+
+.ease-out {
+    background-color: pink;
+    transition-timing-function: ease-out;
+}
+
+.ease-in-out {
+    background-color: rgb(255, 127, 157);
+    transition-timing-function: ease-in-out;
+}
+
+.btn {
+    margin: 50px;
+    padding: 20px 30px;
+    border: 0;
+    border-radius: 30px;
+    background-color: rgb(164, 171, 135);
+    color: #172015;
+    font: 700 1rem/1.2 sans-serif;
+    cursor: pointer;
+    transform: skew(5deg);
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    cursor:pointer;
+    animation: nitin 2s linear 0s infinite;
+
+}
+@keyframes nitin{
+   from{
+   }
+
+   to{
+      transform: translate(0, -5px) scale(1.1) rotate(10deg);
+   }
+}
+
+.btn:hover {
+    transform: skew(5deg) translateY(-5px) scale(1.1) rotate(5deg);
+    box-shadow: 0 10px 10px rgba(121, 121, 121, 0.312);
+}
+
+.sujal,
+.singh {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90px;
+    min-height: 48px;
+    margin: 16px;
+    padding: 8px;
+    border: 1px solid #222;
+    color: #111;
+    font-weight: 700;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+.sujal {
+    background-color: aqua;
+    animation-name: sujal;
+}
+
+.singh {
+    background-color: aquamarine;
+    animation-name: singh;
+}
+
+@keyframes sujal {
+    from {
+        background-color: aqua;
+        color: #111;
+        transform: translateX(0);
+    }
+
+    to {
+        background-color: #111827;
+        color: #fff;
+        transform: translateX(30px);
+    }
+}
+
+@keyframes singh {
+    0% {
+        background-color: #b91c1c;
+        color: #fff;
+        width: 90px;
+    }
+
+    25% {
+        background-color: #1d4ed8;
+        color: #fff;
+        width: 120px;
+    }
+
+    75% {
+        background-color: aquamarine;
+        color: #111;
+        width: 110px;
+    }
+
+    100% {
+        background-color: #0e7490;
+        color: #fff;
+        width: 150px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+

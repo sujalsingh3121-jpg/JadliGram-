@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "scripts": {
+       "dev": "npx @tailwindcss/cli -i ./input.css -o ./output.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.0.0",
+    "tailwindcss": "^4.0.0"
+  }
+}
+
