@@ -1,0 +1,99 @@
+let originalprices = [463, 654, 34556]
+
+let discountedPrices = []
+
+for (value of originalprices) {
+    discountedPrices.push(value * 0.9)
+}
+
+console.log(originalprices);
+console.log(discountedPrices);
+
+const discountedPrices2 = originalprices.map((value) => {
+    return value * 0.9
+})
+
+console.log(discountedPrices2);
+
+let students = [
+    {
+        name: "Sujal",
+        marks: 56,
+    },
+    {
+        name: "Mansi",
+        marks: 88,
+
+    },
+    {
+        name: "Deborita",
+        marks: 99,
+    },
+    {
+        name: "Shivam",
+        marks: 67,
+    },
+]
+
+// const studentNames = students.map((student) => student.name)
+// const Marks = students.map((student) => student.marks)
+
+// console.log(studentNames, Marks);
+
+// let boostedMarks = students.map((student) => {
+//     return { ...student, marks: student.marks + 10 }
+// })
+
+// console.log(boostedMarks);
+
+// let failedStudents = []
+// students.forEach((students) => {
+//     if (students.marks < 33) {
+//         failedStudents.push(students)
+//     }
+// })
+// console.log(failedStudents);
+
+const failedStudents = students
+    .filter((student) => student.marks < 33)
+    .map((student) => student.name);
+
+if (failedStudents.length > 0) {
+    console.log("Failed students:", failedStudents);
+} else {
+    console.log("Failed students: none");
+}
+
+// const failedStudents = students.filter((students)=> students.marks < 33).map((students)=> students.name)
+
+let Marks = [556, 24, 62, 73, , 78]
+// let TotalMarks = 0
+// marks.forEach((marks) => TotalMarks = TotalMarks + marks)
+// console.log(TotalMarks);
+
+const TotalMarks = Marks.reduce((accumulator, currentValue) => {
+    return accumulator + (currentValue ?? 0);
+}, 0);
+
+console.log("Total marks:", TotalMarks);
+
+
+const attendance = ["present", "present", "absent", "present", "absent",]
+let obj = {}
+attendance.forEach((value) => {
+    if (obj[value]) {
+        obj[value] = obj[value] + 1
+    } else {
+        obj[value] = 1
+    }
+})
+console.log(obj);
+
+//by reduce
+
+const obje = attendance.reduce((acc, value) => {
+    acc[value] = (acc[value] || 0) + 1;
+    return acc;
+}, {})
+
+console.log(obje);
