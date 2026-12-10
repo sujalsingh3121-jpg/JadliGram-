@@ -1,0 +1,11 @@
+{
+  "editor.quickSuggestions": {
+    "strings": "on"
+  },
+  "editor.colorDecorators": true,
+  "tailwindCSS.suggestions": true,
+  "tailwindCSS.colorDecorators": true,
+  "tailwindCSS.experimental.configFile": {
+    "Lecture5/Js Project 1/index.css": "Lecture5/Js Project 1/**"
+  }
+}

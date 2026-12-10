@@ -1,0 +1,9 @@
+.hidden {
+    display: none;
+}
+
+.error-message {
+    color: #c62828;
+    display: block;
+    margin-top: 4px;
+}

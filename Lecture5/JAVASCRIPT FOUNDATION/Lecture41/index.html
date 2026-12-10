@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <h2 >Hello Everyone </h2>
+    <form id="form" action="">
+        <div>
+            <label for="name">Name:</label> 
+          <input type="text" id="name" name="name" required placeholder="Enter your Name">
+          <span id="error-message" class="error-message"></span>
+    </div>
+    <br>
+    <div>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required placeholder="Enter your Email">
+        <span id="email-error" class="error-message"></span>
+    </div>
+    <br>
+        <div>
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" minlength="8" required placeholder="Enter your Password">
+    </div>
+    <p id="password-hint" class="hidden">Must be at least 8 characters</p>
+    <br>
+     <div>
+        <label for="bio">Bio</label>
+        <textarea id="bio" name="bio" maxlength="150" placeholder="Enter your Bio"></textarea>
+        <span id="charcount">150 characters remaining</span>
+    </div>
+    <br>
+    <div>
+        <label for="checkbox">I agree to the terms and conditions</label>
+        <input type="checkbox" id="checkbox" name="terms" required>
+    </div>
+    <br>
+
+    <div>
+        <label for="country">Select your Country:</label>
+        <select name="country" id="country">
+            <option value="India">India</option>
+            <option value="USA">USA</option>
+            <option value="Canada">Canada</option>
+            <option value="UK">UK</option>
+            <option value="Italy">Italy</option>
+        </select>
+    </div>
+    <br>
+    <button type="submit" id="LogIn">Log In</button>
+    </form>
+    <script src="index.js"></script>
+</body>
+</html>
