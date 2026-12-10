@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo App</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+<body class="bg-slate-100">
+    <main class="mx-auto mt-12 max-w-md rounded-xl bg-white p-6 shadow-lg">
+        <h1 class="mb-5 text-2xl font-bold text-slate-900">To Do App</h1>
+        <form id="todo-form" action="" class="flex gap-3">
+            <label for="todoInput" class="sr-only">Task description</label>
+            <input id="todoInput" name="todo" placeholder="Enter task description" required
+                class="min-w-0 flex-1 rounded-lg border border-slate-300 p-3 outline-none focus:border-violet-600 focus:ring-2 focus:ring-violet-200" type="text">
+            <button type="submit"
+                class="rounded-lg bg-violet-700 px-5 py-3 font-semibold text-white hover:bg-violet-800 focus:outline-none focus:ring-2 focus:ring-violet-500 focus:ring-offset-2">Add</button>
+        </form>
+        <div class="mt-5 flex items-center justify-between border-b border-slate-200 pb-3 text-sm text-slate-600">
+            <p id="task-count" class="font-semibold">Tasks (0)</p>
+            <p id="completed-count">Completed: 0</p>
+        </div>
+        <ul id="todo-list" class="mt-5 space-y-2">
+        </ul>
+    </main>
+    <script src="index.js"></script>
+</body>
+</html> 
